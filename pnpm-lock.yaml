@@ -177,8 +177,8 @@ importers:
         specifier: file:.vendor/mierkhat-sdk-0.1.0-eb0a7c8cc8fb.tgz
         version: file:.vendor/mierkhat-sdk-0.1.0-eb0a7c8cc8fb.tgz(debug@4.4.3)
       '@stellar/freighter-api':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       lucide-react:
         specifier: 1.61.0
         version: 1.61.0(@types/react@19.2.2)(react@19.3.1)
@@ -216,9 +216,6 @@ importers:
       typescript:
         specifier: 7.0.2
         version: 7.0.2
-      vite:
-        specifier: 8.3.5
-        version: 8.3.5(@types/node@24.10.0)
       vitest:
         specifier: 5.0.5
         version: 5.0.5(@types/node@24.10.0)(happy-dom@21.0.4)(vite@8.3.5(@types/node@24.10.0))
@@ -552,8 +549,9 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@stellar/freighter-api@6.0.1':
-    resolution: {integrity: sha512-eqwakEqSg+zoLuPpSbKyrX0pG8DQFzL/J5GtbfuMCmJI+h+oiC9pQ5C6QLc80xopZQKdGt8dUAFCmDMNdAG95w==}
+  '@stellar/freighter-api@6.0.2':
+    resolution: {integrity: sha512-J/jOPuwbcfXOJJ0djxzC2+lW06nB7rBXJ1AvwQX+83ohqsSE5q64rbdqe/qzA+teKD7mDNkeaAc6OwR5TSZTlg==}
+    deprecated: '@stellar/freighter-api is deprecated. Use @stellar/varial-sdk for new features. Bug fixes continue for now.'
 
   '@stellar/js-xdr@5.0.0':
     resolution: {integrity: sha512-HBDNKnxr+ecdaEmbZ0mcKkirOF8tXXEbWSw34P3wT40Tn3g+u+cCH17xAWZymzscq8cojHB8340pR8QNVaD32w==}
@@ -1428,7 +1426,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@stellar/freighter-api@6.0.1':
+  '@stellar/freighter-api@6.0.2':
     dependencies:
       buffer: 6.0.3
       semver: 7.7.1
